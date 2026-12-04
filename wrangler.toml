@@ -1,0 +1,17 @@
+name = "uno"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+keep_vars = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "uno-memory"
+database_id = "0dcf571a-c67c-48d7-9456-a8ee2e5968af"
