@@ -1,0 +1,11 @@
+name = "uno"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "./public"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "uno-memory"
+database_id = "0dcf571a-c67c-48d7-9456-a8ee2e5968af"
